@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.1.3"
 
 package:
   name: pyearthmesh
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/changliao1025/pyearthmesh/archive/v${{ version }}.tar.gz
-  sha256: 3438715d96edb5d46a882165df1896d26d98c88034d0036450817b9a31b4fb05
+  sha256: 091d83be2c765fce7592de8fe2de97418e1db2f4851d1b7082ad61d0bdc8dd2d
 
 build:
   number: 0
